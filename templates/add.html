@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Agregar noticia</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header style="text-align:center; padding: 20px 0; background-color:#0984e3; color:white; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <h1>📝 Agregar nueva noticia</h1>
+        <p style="margin:5px 0 0 0; font-size:1em;">Introduce tus noticias de béisbol</p>
+    </header>
+
+    <!-- Formulario -->
+    <main>
+        <form method="POST">
+            <label>Título:</label>
+            <input type="text" name="titulo" placeholder="Escribe el título de la noticia" required>
+
+            <label>Contenido:</label>
+            <textarea name="contenido" rows="6" placeholder="Escribe el contenido completo de la noticia" required></textarea>
+
+            <button type="submit">Guardar noticia</button>
+        </form>
+
+        <div style="text-align:center; margin-top:20px;">
+            <a href="/" class="boton">← Volver al inicio</a>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer style="text-align:center; padding:15px; color:#555; border-top:1px solid #ccc; margin-top:50px;">
+        &copy; 2025 Beisbol News. Todos los derechos reservados.
+    </footer>
+</body>
+</html>

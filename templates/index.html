@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Noticias de Béisbol</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header style="text-align:center; padding: 20px 0; background-color:#0984e3; color:white; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+        <h1>⚾ Noticias de Béisbol</h1>
+        <p style="margin:5px 0 0 0; font-size:1.1em;">Últimas noticias y análisis</p>
+        <a href="/agregar" class="boton">📝 Agregar noticia</a>
+    </header>
+
+    <!-- Contenedor de noticias -->
+    <main class="contenedor">
+        {% for n in noticias %}
+            <div class="noticia">
+                <h2>{{ n.titulo }}</h2>
+                <p>{{ n.contenido }}</p>
+                <span>{{ n.fecha }}</span>
+            </div>
+        {% else %}
+            <p>No hay noticias aún.</p>
+        {% endfor %}
+    </main>
+
+    <!-- Pie de página -->
+    <footer style="text-align:center; padding:15px; color:#555; border-top:1px solid #ccc;">
+        &copy; 2025 Beisbol News. Todos los derechos reservados.
+    </footer>
+</body>
+</html>

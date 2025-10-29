@@ -1,0 +1,135 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Encabezado ===== */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin: 20px 0;
+    font-size: 2.5em;
+    letter-spacing: 1px;
+}
+
+/* ===== Botón Agregar noticia ===== */
+.boton {
+    display: inline-block;
+    margin: 10px auto 30px auto;
+    padding: 12px 25px;
+    background-color: #0984e3;
+    color: #ffffff;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.boton:hover {
+    background-color: #74b9ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Contenedor de noticias ===== */
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 0 20px 50px 20px;
+}
+
+/* ===== Tarjeta de noticia ===== */
+.noticia {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.noticia:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.noticia h2 {
+    margin-top: 0;
+    color: #2c3e50;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.noticia p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 1em;
+}
+
+.noticia span {
+    display: block;
+    text-align: right;
+    color: #888;
+    font-size: 0.85em;
+    margin-top: 15px;
+}
+
+/* ===== Formulario de agregar noticia ===== */
+form {
+    max-width: 600px;
+    margin: 20px auto 50px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #0984e3;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #74b9ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Enlaces ===== */
+a {
+    color: #0984e3;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #74b9ff;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 600px) {
+    .contenedor {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+    }
+}
